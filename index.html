@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090609">
+<title>Um pouquinho da minha cabeça ❤️</title>
+<style>
+:root { --pink:#ff7897; --wine:#a51e43; --paper:#160d12; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  margin:0; min-height:100vh; color:#fff;
+  background: radial-gradient(ellipse at top, #35101e 0%, #130910 48%, #070607 100%);
+  font-family: Georgia, "Times New Roman", serif;
+  display:flex; justify-content:center; align-items:center;
+  padding:28px 16px; overflow-x:hidden;
+}
+main { width:min(720px,100%); text-align:center; position:relative; z-index:1; }
+.eyebrow { color:#eaa2b4; letter-spacing:.18em; text-transform:uppercase; font:11px Arial,sans-serif; }
+h1 { color:#ff9bb2; font-weight:normal; font-size:clamp(27px,6vw,42px); margin:14px 0; }
+.intro { color:#e8d9de; line-height:1.7; font-size:16px; }
+.envelope-wrap { margin:30px auto 18px; }
+.envelope {
+  border:1px solid #9e3654; border-radius:18px; width:190px; height:132px;
+  margin:auto; display:grid; place-items:center; cursor:pointer;
+  background:linear-gradient(145deg,#57162d,#210d18);
+  box-shadow:0 12px 45px #0009, inset 0 0 25px #ff78971a;
+  font-size:70px; transition:transform .25s, box-shadow .25s;
+  animation:float 3s ease-in-out infinite;
+}
+.envelope:hover { transform:translateY(-5px) scale(1.04); box-shadow:0 16px 55px #000b,0 0 25px #a51e4355; }
+@keyframes float { 50% { transform:translateY(-8px); } }
+button {
+  border:0; border-radius:999px; padding:14px 25px; margin-top:15px;
+  color:white; background:linear-gradient(135deg,#b52b50,#78152f);
+  font-size:15px; cursor:pointer; box-shadow:0 8px 24px #0006;
+}
+button:hover { filter:brightness(1.15); }
+#letter {
+  display:none; text-align:left; margin:30px auto 0; padding:clamp(22px,5vw,42px);
+  background:linear-gradient(160deg,#1b1017f2,#100b0ff5);
+  border:1px solid #783047; border-radius:18px;
+  box-shadow:0 18px 65px #0009; line-height:1.85;
+  animation:fadeIn 1s ease both;
+}
+#letter h2 { text-align:center; color:#ff9bb2; font-weight:normal; font-size:27px; margin:0 0 26px; }
+#letter p { color:#f6edf0; font-size:16px; margin:0 0 19px; }
+#letter .ending { text-align:center; color:#ff9bb2; font-size:20px; margin-top:30px; }
+@keyframes fadeIn { from {opacity:0; transform:translateY(18px)} to {opacity:1;transform:translateY(0)} }
+.heart { position:fixed; bottom:-35px; color:#ff6d91; pointer-events:none; z-index:0; animation:rise 6s linear forwards; }
+@keyframes rise { to { transform:translateY(-110vh) rotate(35deg); opacity:0; } }
+.note { color:#bdaab1; font:12px Arial,sans-serif; margin-top:24px; }
+@media(max-width:480px) { #letter p {font-size:15px;} .envelope {width:165px;height:115px;font-size:60px;} }
+</style>
+</head>
+<body>
+<main>
+  <section id="cover">
+    <div class="eyebrow">uma pequena surpresa</div>
+    <h1>Tem uma coisa que queria te contar…</h1>
+    <p class="intro">Não é exatamente uma carta. É só um pouquinho do que passa aqui dentro. KKKKK ❤️</p>
+    <div class="envelope-wrap">
+      <div class="envelope" role="button" tabindex="0" aria-label="Abrir a carta" onclick="openLetter()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openLetter()}">💌</div>
+    </div>
+    <button onclick="openLetter()">Abrir minha surpresa</button>
+    <div class="note">Feito com carinho — e um pouquinho de coragem.</div>
+  </section>
+
+  <article id="letter">
+    <h2>Um pouquinho da minha cabeça…</h2>
+    <p>Você provavelmente esperava encontrar uma cartinha, mas acabou encontrando um pouquinho da minha cabeça. KKKKKK. Prepare-se...</p>
+
+    <p>Ontem vi um TikTok em que a moça falava: "Quando ela me acha fofa, mas não imagina que posso, numa noite aleatória, escrever tudo o que sinto por ela". Achei fofo, até vi outros vídeos parecidos, mas, sei lá, era só mais um vídeo na minha tela infinita.</p>
+
+    <p>Hoje vi um vídeo quase idêntico ao anterior e refleti que não preciso de uma noite qualquer, daquelas em que normalmente estamos dispersas, pensando na vida ou entediadas (claro, algumas estudando kkkkkk), para escrever sobre você. É porque você parece que, de fato, já faz parte da minha mente. Posso estar fazendo qualquer coisa, mas sempre encontro seu reflexo nos meus pensamentos. Por mais ocupada que esteja, você aparece. E, para mim, isso parece loucura de verdade. É muito estranho, cara.</p>
+
+    <p>Seguindo essa linha de raciocínio, parei para refletir sobre o que conversamos ontem, que levei na brincadeira, mas, relendo tudo, talvez você não tenha levado tão na brincadeira assim kkkkkkk.</p>
+
+    <p>Hoje postei aquele negócio lá no Instagram com o qual me identifiquei bastante, porque essa é a minha realidade: eu não consigo acreditar em ninguém, não consigo fazer ninguém ficar, afasto todo mundo e acho que todo mundo me considera insuportável.</p>
+
+    <p>Às vezes faço aquelas brincadeiras kkkkk que, depois, percebo que foram erros nas minhas falas. É quase como um tropeço, mas saiba que errei tentando acertar kkkkkkk. Me desculpa por ser assim, tão perturbada da cabeça. Acho que, no fim das contas, eu menti: não sou tão boa da cabeça assim. Sou cheia de falhas e defeitos e, às vezes, acho que te prender aqui é tirar sua liberdade, é fazer você perder seu tempo.</p>
+
+    <p>Porém, falo isso quase chorando só de imaginar você querendo ir embora. Que contraditório, né?!</p>
+
+    <p>Mas penso assim porque não poderia dizer que você é diferente das outras, porque você é única. É como aqueles diamantes que as pessoas encontram em cachoeiras e rios (em algum canto do mundo aí kkkkkk), no meio de tantas pedras comuns. E você é exatamente isso para mim: um diamante que quero para mim em meio a tantas pedras comuns.</p>
+
+    <p>Eu gosto de você porque parece que você pensa como eu. Você me permite ser quem sou. Gosto da forma como você pensa, da forma como vive, e sua determinação me encanta. Você é estranha como eu e nem sequer precisou me tocar para me conquistar.</p>
+
+    <p>Eu não acredito em histórias de contos de fadas, muito menos nesses romances de novelas e filmes ensaiados kkkkkkkkk. Mas por que você faz tudo parecer diferente? Por que me faz ter uma visão diferente do futuro e das pessoas?</p>
+
+    <p>E é verdade quando mando aqueles videozinhos do TikTok que dizem "você é a melhor parte do meu dia" ou "você torna meu dia melhor". É porque todos os dias me pergunto qual é o sentido da vida, quando de fato chegará o fim dos tempos e blá-blá-blá. Minha mente se encontra em um caos todos os dias, mas parece que uma simples mensagem sua coloca tudo no lugar.</p>
+
+    <p>Parei para pensar que talvez, de fato, eu goste de você. Você não é só mais uma obsessão nova, porque, se fosse, eu já teria enjoado. Mas, de verdade, eu faria de tudo por você.</p>
+
+    <p>E me sinto uma boba escrevendo tudo isso, porque não sei qual será sua reação. E, falando em reação, não espero que você diga um monte de palavras bonitas para mim. Só quero que tente entender um pouquinho a minha mente, que tenha paciência comigo e que me permita ser quem sou.</p>
+
+    <p>Pensei um milhão de vezes se mandava ou não. Normalmente, não mostro a ninguém os textos que escrevo sobre ou para as pessoas, mas, com você, quero permitir que me conheça, que me entenda, porque, no fundo, sinto que você me entende.</p>
+
+    <p>Mesmo que você não esteja aqui, mesmo que não fale nada, só de pensar em você já sinto uma sensação de paz.</p>
+
+    <p>E, se algum dia, por algum motivo, você decidir partir, quero que saiba que me conheceu de verdade, assim como quero conhecer você de verdade. Mas, sendo sincera, não quero que exista um fim para nós. Quero que a gente tenha tempo de viver muita coisa juntas, de colecionar histórias e continuar descobrindo uma à outra. Só espero que, enquanto existir um nós, a gente seja verdadeira uma com a outra, porque eu gosto de você de um jeito que nem sei explicar e quero muito que isso dure.</p>
+
+    <p class="ending">E é isso. Fim. ❤️</p>
+  </article>
+</main>
+<script>
+let heartsStarted = false;
+function openLetter() {
+  document.getElementById('cover').style.display = 'none';
+  document.getElementById('letter').style.display = 'block';
+  window.scrollTo({top:0,behavior:'smooth'});
+  if (!heartsStarted) {
+    heartsStarted = true;
+    setInterval(createHeart, 850);
+  }
+}
+function createHeart() {
+  const heart = document.createElement('span');
+  heart.className = 'heart';
+  heart.textContent = Math.random() > .5 ? '♥' : '♡';
+  heart.style.left = Math.random()*100 + 'vw';
+  heart.style.fontSize = (13 + Math.random()*17) + 'px';
+  heart.style.animationDuration = (5 + Math.random()*3) + 's';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 8500);
+}
+</script>
+</body>
+</html>
